@@ -1,0 +1,30 @@
+AirportName,City,Country,IATA,Latitude,Longitude,Airline,FlightType,LayoverAirports,DurationMinutes,PriceINR
+Indira Gandhi International Airport,Delhi,India,DEL,28.5562,77.1000,Air India,Direct,,150,4500
+Chhatrapati Shivaji Maharaj International Airport,Mumbai,India,BOM,19.0896,72.8656,IndiGo,Direct,,130,4000
+Kempegowda International Airport,Bangalore,India,BLR,13.1986,77.7066,SpiceJet,Indirect,DEL,180,5200
+Rajiv Gandhi International Airport,Hyderabad,India,HYD,17.2403,78.4294,IndiGo,Indirect,BOM,170,5000
+Netaji Subhas Chandra Bose International Airport,Kolkata,India,CCU,22.6547,88.4467,GoAir,Direct,,160,4700
+Pune Airport,Pune,India,PNQ,18.5822,73.9197,IndiGo,Direct,,125,3800
+Cochin International Airport,Kochi,India,COK,10.1520,76.4019,SpiceJet,Direct,,160,4600
+Dabolim Airport,Goa,India,GOI,15.3800,73.8313,GoAir,Indirect,BLR,190,4800
+Chennai International Airport,Chennai,India,MAA,12.9941,80.1709,Air India,Direct,,140,4300
+Sardar Vallabhbhai Patel International Airport,Ahmedabad,India,AMD,23.0770,72.6347,Air India,Direct,,140,4200
+Bagdogra Airport,Siliguri,India,IXB,26.6833,88.3286,IndiGo,Direct,,150,4300
+Lokpriya Gopinath Bordoloi International Airport,Guwahati,India,GAU,26.1063,91.5857,SpiceJet,Indirect,DEL,180,5200
+Abu Dhabi International Airport,Abu Dhabi,UAE,AUH,24.4333,54.6511,Etihad Airways,Direct,,200,14500
+Dubai International Airport,Dubai,UAE,DXB,25.2532,55.3657,Emirates,Direct,,210,15000
+Doha Hamad International Airport,Doha,Qatar,DOH,25.2731,51.6081,Qatar Airways,Direct,,190,14000
+Heathrow Airport,London,UK,LHR,51.4700,-0.4543,British Airways,Indirect,DXB,480,35000
+Charles de Gaulle Airport,Paris,France,CDG,49.0097,2.5479,Air France,Direct,,460,32000
+Frankfurt Airport,Frankfurt,Germany,FRA,50.0379,8.5622,Lufthansa,Indirect,CDG,440,31000
+John F. Kennedy International Airport,New York,USA,JFK,40.6413,-73.7781,Delta Airlines,Indirect,LHR,540,40000
+Los Angeles International Airport,Los Angeles,USA,LAX,33.9416,-118.4085,American Airlines,Direct,,550,42000
+Toronto Pearson International Airport,Toronto,Canada,YYZ,43.6777,-79.6248,Air Canada,Direct,,520,38000
+Singapore Changi Airport,Singapore,Singapore,SIN,1.3644,103.9915,Singapore Airlines,Direct,,300,28000
+Tokyo Haneda Airport,Tokyo,Japan,HND,35.5494,139.7798,Japan Airlines,Direct,,350,31000
+Bangkok Suvarnabhumi Airport,Bangkok,Thailand,BKK,13.6899,100.7501,Thai Airways,Direct,,280,22000
+Kuala Lumpur International Airport,Kuala Lumpur,Malaysia,KUL,2.7456,101.7072,Malaysia Airlines,Indirect,BKK,300,23000
+Sydney Kingsford Smith Airport,Sydney,Australia,SYD,-33.9399,151.1753,Qantas,Direct,,780,45000
+Melbourne Airport,Melbourne,Australia,MEL,-37.6690,144.8410,Virgin Australia,Indirect,SYD,750,43000
+Istanbul Airport,Istanbul,Turkey,IST,41.2753,28.7519,Turkish Airlines,Direct,,430,32000
+Cairo International Airport,Cairo,Egypt,CAI,30.1219,31.4056,EgyptAir,Indirect,IST,460,30000

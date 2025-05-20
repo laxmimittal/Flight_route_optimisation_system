@@ -1,0 +1,39 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build & Run Airline Route Optimisation System",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-I.",
+        "-IC:/curl/include",
+        "-IC:/SFML-2.5.1/include",
+        "-IC:/sqlite",
+        "main.cpp",
+        "api_fetch.cpp",
+        "db_manager.cpp",
+        "data_loader.cpp",
+        "dijkstra.cpp",
+        "sfml_visualizer.cpp",
+        "-LC:/curl/lib",
+        "-LC:/SFML-2.5.1/lib",
+        "-LC:/sqlite",
+        "-lsfml-graphics",
+        "-lsfml-window",
+        "-lsfml-system",
+        "-lcurl",
+        "-lsqlite3",
+        "-o",
+        "AIRLINE_ROUTE_OPTIMISATION_SYSTEM.exe",
+        "&&",
+        "./AIRLINE_ROUTE_OPTIMISATION_SYSTEM.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
